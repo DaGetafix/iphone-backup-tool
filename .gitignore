@@ -1,0 +1,19 @@
+# Logs
+*.log
+backup-log*.txt
+
+# User configuration (create from backup-config.txt.example)
+# Uncomment if you want to ignore user configs
+# backup-config.txt
+
+# Test folders
+test/
+backup/
+temp/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store

@@ -1,0 +1,27 @@
+# iPhone Backup Configuration File - EXAMPLE
+# Copy this file to backup-config.txt and edit with your settings
+
+# Backup destination path (Synology NAS or local folder)
+# Examples:
+# DESTINATION_PATH=\\NAS\Backup\Photos
+# DESTINATION_PATH=D:\Backups\iPhone
+# DESTINATION_PATH=\\192.168.1.100\SharedFolder\Backups
+DESTINATION_PATH=\\YOUR_NAS\Backup\Photos
+
+# iPhone name pattern (used to find your device)
+# Usually "Apple iPhone" or just "iPhone"
+# You can also use partial match like "*iPhone*"
+IPHONE_NAME=*iPhone*
+
+# Log file location
+# Where to save the backup log
+LOG_PATH=.\backup-log.txt
+
+# Backup behavior settings
+# CHECK_DUPLICATES=true  (skip files that already exist)
+# CHECK_DUPLICATES=false (copy all files regardless)
+CHECK_DUPLICATES=true
+
+# File extensions to backup (comma separated)
+# Leave as * to backup all files
+FILE_PATTERNS=IMG_*,DSC*,PHOTO*,VID_*,MOV_*,*
